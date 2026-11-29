@@ -32,6 +32,14 @@ Copy this prompt into the client or its setup agent:
 
 GitHub documents that servers configured in Copilot CLI or a repository are also available in the Copilot app. Registration is client-owned; this project does not install a client plugin or write personal client settings. A hosted client cannot launch a process that exists only on your computer.
 
+## Router passwords
+
+Mock mode needs no router address, username, or password. Do not enter any of them during MCP registration.
+
+For **manual administration only**, connect to your trusted home network and open the Novus-documented default gateway, `http://192.168.1.1/`, or the gateway you configured. Use your current router admin credentials. If they have not been changed, use the factory login on the label underneath your Beacon 6. Use `admin` only if it matches your label or setup; there is no shared default password in this project. Replace the factory admin password through the router's own UI and save the new one in a password manager.
+
+Enter the password directly in the router's login page, not in an agent prompt, MCP arguments, client configuration, shell commands, or repository files. HTTP does not encrypt the connection: use vendor-supported HTTPS if available, and do not expose the admin UI to the internet. A future live adapter should use a local browser sign-in or an OS credential store, with no automatic fallback to factory credentials.
+
 ## Tools and limits
 
 All successes return `source: "mock"` in both structured content and the JSON text fallback.
