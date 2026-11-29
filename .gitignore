@@ -1,0 +1,12 @@
+/dist/
+/node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+*.pem
+*.key
+/local/
+/screenshots/
+.mcp.json
+.github/mcp.json

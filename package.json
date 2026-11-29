@@ -1,0 +1,24 @@
+{
+  "name": "novus-beacon-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local, read-only MCP server with synthetic Novus Beacon 6 fixtures",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^24.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "smoke": "node --test test/stdio.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}
